@@ -270,3 +270,10 @@ This means:
 - [Tailwind CSS](https://tailwindcss.com/) - CSS framework
 - [Zustand](https://zustand-demo.pmnd.rs/) - State management
 - [Koa](https://koajs.com/) - HTTP server
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Robsorianal/Chat2API&type=Date)](https://star-history.com/#Robsorianal/Chat2API&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
