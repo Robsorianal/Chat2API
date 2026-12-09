@@ -277,3 +277,10 @@ This means:
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## 🚧 Pre-release Notice
+This is v0.x, API will break without prior notice.
+Do not use in critical production.
+## 📄 License
+MIT
